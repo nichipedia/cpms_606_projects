@@ -1,0 +1,12 @@
+department,status,age,salary,count
+sales,senior,31-35,46-50,30
+sales,junior,26-30,26-30,40
+sales,junior,31-35,31-35,40
+systems,junior,21-25,46-50,20
+systems,senior,31-35,66-70,5
+systems,junior,26-30,46-50,3
+systems,senior,41-45,66-70,3
+marketing,senior,36-40,46-50,10
+marketing,junior,31-35,41-45,4
+secretary,senior,46-50,36-40,4
+secretary,junior,26-30,26-30,6
